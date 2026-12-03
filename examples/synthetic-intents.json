@@ -3,7 +3,7 @@
   "examples": [
     {
       "id": "demo-notification",
-      "prompt": "Show a notification titled Demo ready.",
+      "prompt": "Show a notification titled “Demo ready”.",
       "expectedBehavior": "Build only when the action catalog and required fields support it."
     },
     {

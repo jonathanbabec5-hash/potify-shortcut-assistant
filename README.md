@@ -4,13 +4,26 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| An iPhone shortcut maker | [See what is included](#what-is-included) | Explore the sanitized developer edition and action catalog. |
+| An iPhone shortcut maker | [Try the notification example](#try-the-notification-example) | Read the prompt and the notification title that it produces. |
 | A developer | [Build the workspace](#build) | Follow the documented local build requirements. |
 | A reviewer | [Read the source boundary](docs/SOURCE-REVIEW.md) | See what the public edition includes and excludes. |
 
 [Full repository tree](docs/DIRECTORY.md) · [Technical whitepaper](docs/WHITEPAPER.md) · [Developer and sales pilot](docs/PILOT-MARKETING.md)
 
 POTIFY Shortcut Studio is a companion for designing, inspecting, validating, and exporting iOS Shortcuts. This repository is a public, sanitized developer edition of the owner-reviewed source; it is not a production deployment or an Apple product.
+
+### Try the notification example
+
+The first [fictional intent](examples/synthetic-intents.json) asks: **Show a notification titled “Demo ready”.** The quotation marks tell the local planner exactly which words belong in the banner.
+
+| Planner output | Expected value |
+| --- | --- |
+| Action | Show Notification (`is.workflow.actions.notification`) |
+| Title field | `WFNotificationActionTitle` |
+| Title text | `Demo ready` |
+| Additional input needed | None |
+
+This is the expected plan. Running the notification requires importing and running the shortcut on your device.
 
 ## What is included
 
